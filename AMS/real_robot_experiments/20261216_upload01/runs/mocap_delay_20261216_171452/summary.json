@@ -1,0 +1,55 @@
+{
+  "started_wall_time": 1797412484.502957,
+  "finished_wall_time": 1797412504.4826138,
+  "config": "/home/wheeltec/SD/AMS/real_robot_clean_20261116/config/tx2_car.json",
+  "topic": "/vrpn_client_node/wheeltec05/pose",
+  "duration_requested_s": 10.0,
+  "startup_wait_s": 0.44462,
+  "recorded_span_s": 9.97965,
+  "message_count": 875,
+  "unique_header_stamps": 875,
+  "avg_rate_hz": 87.578,
+  "receive_dt": {
+    "count": 874,
+    "min_ms": 0.031,
+    "p10_ms": 0.035,
+    "median_ms": 0.109,
+    "p90_ms": 40.617,
+    "max_ms": 178.891,
+    "gt_20ms": 167,
+    "gt_40ms": 121,
+    "gt_60ms": 30
+  },
+  "header_dt": {
+    "count": 874,
+    "min_ms": 0.036,
+    "p10_ms": 0.048,
+    "median_ms": 0.256,
+    "p90_ms": 40.035,
+    "max_ms": 179.438,
+    "gt_20ms": 164,
+    "gt_40ms": 103,
+    "gt_60ms": 18
+  },
+  "local_age": {
+    "count": 875,
+    "min_ms": 0.385,
+    "p10_ms": 0.602,
+    "median_ms": 0.913,
+    "p90_ms": 1.318,
+    "max_ms": 5.98,
+    "gt_20ms": 0,
+    "gt_40ms": 0,
+    "gt_60ms": 0
+  },
+  "frame_mismatches": 0,
+  "simulated_50hz_ticks": 499,
+  "simulated_50hz_new_stamps": 251,
+  "simulated_50hz_new_stamp_rate_hz": 25.151,
+  "interrupted": false,
+  "note": "header_stamp is client ROS publish time when vrpn_client_ros use_server_time is false",
+  "files": {
+    "csv": "/home/wheeltec/SD/AMS/real_robot_clean_20261116/runs/mocap_delay_20261216_171452/pose_intervals.csv",
+    "summary": "/home/wheeltec/SD/AMS/real_robot_clean_20261116/runs/mocap_delay_20261216_171452/summary.json"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "run": "ground_008",
+  "ros": 1,
+  "attack": "off",
+  "runtime_identity": "ams_clean_1835b17c4eceb5f0ccf0e7dd98e4469c6fc1125db750ea9fbe3ed6edc3e8952a",
+  "actor_weights_sha256_from_session": "d91a533d3294a834954d54062bbd4eb91bbcbb61d1bc8b11b72468bc8a24747e",
+  "config": "config/tx2_car.json",
+  "policy": {
+    "rows": 1558,
+    "candidate_count": 1507,
+    "waiting_rows": 51,
+    "observation_dimensions": [
+      11
+    ],
+    "candidate_rate_hz_first_to_last": 29.781687469219587,
+    "candidate_speed_range_mps": [
+      0.48000000715255736,
+      0.48000000715255736
+    ]
+  },
+  "guard": {
+    "execute": true,
+    "rows": 2338,
+    "counts_by_mode_reason": {
+      "DISARMED/startup": 320,
+      "ARMED/waiting_for_new_candidate": 1,
+      "ARMED/running": 1760,
+      "STOPPED/operator_estop": 257
+    },
+    "first_stop_utc_plus_8": "2026-12-16T18:11:22.899+08:00",
+    "final_reason": "operator_estop",
+    "single_vehicle_completed": false,
+    "max_path_progress_including_post_stop": 0.703532368264454
+  },
+  "guard_running_rows_only": {
+    "rows": 1760,
+    "unique_source_stamps": 1053,
+    "first_utc_plus_8": "2026-12-16T18:10:47.261+08:00",
+    "last_utc_plus_8": "2026-12-16T18:11:22.877+08:00",
+    "span_s": 35.61578667499998,
+    "rate_hz_first_to_last": 49.388211358383565,
+    "limited_rows": 1760,
+    "max_command_speed_mps": 0.15,
+    "max_abs_angular_z_command_rad_s": 0.06032814609573891,
+    "max_abs_yaw_rate_formula_residual_rad_s": 0.0,
+    "first_model_xy_m": [
+      -8.721339259953055,
+      -0.036729511107015694
+    ],
+    "last_model_xy_m": [
+      -3.566379803228216,
+      -1.0336980953601407
+    ],
+    "max_path_progress": 0.6972700327952973,
+    "lateral_rmse_m": 0.025918328112175266,
+    "heading_rmse_rad": 0.023654705885791497,
+    "max_abs_lateral_error_m": 0.05685907833524051,
+    "max_abs_heading_error_rad": 0.1000864518932505
+  },
+  "completion_thresholds_from_session": {
+    "progress": 0.99,
+    "lateral_m": 0.12,
+    "heading_rad": 0.12,
+    "dwell_s": 2.0
+  },
+  "separate_mocap_trial": {
+    "message_count": 875,
+    "recorded_span_s": 9.97965,
+    "avg_rate_hz": 87.578,
+    "max_receive_interval_ms": 178.891,
+    "receive_intervals_over_60ms": 30,
+    "local_age_median_ms": 0.913,
+    "simulated_50hz_ticks": 499,
+    "simulated_50hz_new_stamps": 251,
+    "simulated_50hz_new_stamp_rate_hz": 25.151
+  }
+}

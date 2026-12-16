@@ -1,0 +1,2 @@
+# Keep the source logs byte-identical across Windows and Linux checkouts.
+* -text

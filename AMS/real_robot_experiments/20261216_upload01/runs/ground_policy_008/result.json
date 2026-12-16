@@ -1,0 +1,11 @@
+{
+  "ended_wall_time": 1797415886.6635118,
+  "status": "stopped",
+  "error": null,
+  "role": "policy",
+  "execute": false,
+  "final_guard_mode": "DISARMED",
+  "final_guard_reason": "startup",
+  "single_vehicle_completed": false,
+  "partial_data_preserved": true
+}

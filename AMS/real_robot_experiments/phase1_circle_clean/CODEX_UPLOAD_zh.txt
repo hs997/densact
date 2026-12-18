@@ -1,0 +1,21 @@
+请整理本轮 Meta-AMS 第一阶段实车资料，只处理 wheeltec05 单车、无攻击、同心圆变道。只归档已经采集的数据，不启动车辆、不改控制代码或阈值、不运行训练与其他实验。
+
+仓库 https://github.com/hs997/densact.git
+分支 agent/ams-paper-handoff-20261103
+本轮指南 AMS/real_robot_experiments/phase1_circle_clean/README.md
+汇总模板 AMS/real_robot_experiments/phase1_circle_clean/experiment_summary.csv
+上批依据 AMS/real_robot_experiments/20261218_upload02/，提交 36175d4edf8256607835212506af413a181f8582
+
+1. 先读本轮指南，核对本机实际运行目录和 Git 状态。保留现场源码、配置、日志与未提交改动。用目标分支远程最新提交的独立工作副本整理，禁止清理、重置、覆盖原件或强推。若没有新实测数据，报告缺项并停止上传。
+
+2. 在 AMS/real_robot_experiments/ 下按实际采集日新建 YYYYMMDD_upload03/，重名就递增编号。保留上一批和指南目录。每次新尝试分配一个 run_id，配对 policy、guard、视频、bag 和 notes/<run_id>.md。包括失败和人工中止，勿混入回环、旧试验、多车或攻击数据。原始文件只在公开副本中做必要脱敏。
+
+3. 两端各保存 session.json、samples.csv、result.json。对照会话内配置、运行标识、权重及实际文件哈希。归档运行源码、启动参数和生效配置，逐文件哈希一致时可直接引用上批对应文件和完整提交。说明相对上次的改动、底盘实际倍率与延时设置。缺失值填 NA 并写原因，禁止用旧源码、估算值或零值代替缺失证据。
+
+4. 复制汇总模板，一次尝试一行，路径相对新批次根。时间含时区，距离用 m，角度用 rad。运行段筛 guard 的 mode=ARMED 且 reason=running，时长为 monotonic_time 首末差，横向和航向按样本等权计算 RMSE 与绝对峰值。横向用 cross_track_error_m，航向用 heading_error_rad。保留原始 path_progress 的 0–2 尺度。引导末和外圈初分别取运行段进度为 0 的末行及进度达到 1 的首行，未进入下一段则相应边界填 NA。记录首次 FINISH_CAPTURE 的进度及有符号横向误差。CSV 行号含表头。
+
+5. 找首次 STOPPED，核对它之前是否有连续的 FINISH_CAPTURE。保持段含两端，按本轮指南检查首帧起每一行的进度和误差以及保持时长。首停原因和 result.json 的 final_guard_reason 分开保存。assessment 填 strict_pass、capture_only、incomplete 或 review。单看完成标志不能区分两档。首停前人工中止记 incomplete，缺关键证据或程序与复算矛盾记 review。实际停车、干预、碰撞与越界按现场记录和影像分别填 yes、no 或 NA，退出时急停不得自动算作运行中干预。不要套用旧直线路径的 99% 和 2 s 规则。
+
+6. 在批次 README.md 汇总实测次数、严格通过、仅捕获、中止与待核查次数，列出逐次文件、变更和缺项。保留现场原始视频，核查 bag 和视频的时段。不得公开凭据、敏感地址、未经允许的人像或私有内容。大文件仅用仓库支持的 Git LFS 或已授权存储，核实可下载。未能交付的文件注明大小、SHA-256、原因及保留位置。为交付副本生成相对路径 SHA256SUMS，排除清单本身并校验。
+
+7. 仅暂存新批次，核对差异后正常提交并推送到上述分支，保留远程并发更新。在新的远程检出副本核对文件、清单和实际大文件。最后返回完整提交 SHA、GitHub 批次链接、文件数、逐次结论和缺项。

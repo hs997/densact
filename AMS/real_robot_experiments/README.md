@@ -1,6 +1,18 @@
-# Meta-AMS 单车实车实验｜采集与回传指南
+# Meta-AMS 实车实验
 
-**下一批目标是在 wheeltec05 上完成一次无攻击的全程变道，记录回正、稳定保持和停车。** 本页是现场操作清单。首批实测结果见 [ground_008 试跑记录](20261216_upload01/README.md) · [实车轨迹图](20261216_upload01/analysis/ground_008.png) · [现场硬件记录](20261216_upload01/wheeltec05.docx)。
+**当前任务　[第一阶段 · 单车无攻击同心圆变道复验](phase1_circle_clean/README.md)**
+
+[现场采集清单](phase1_circle_clean/README.md) · [空白汇总表](phase1_circle_clean/experiment_summary.csv) · [给采集电脑 Codex 的回传指令](phase1_circle_clean/CODEX_UPLOAD_zh.txt) · [上次实测 012、013、017](20261218_upload02/README.md)
+
+本轮只复验单车 clean。圆形路径的原始进度到 2，严格终点条件需保持 0.5 s。后续依次为多车无攻击变道和多车带攻击变道。
+
+---
+
+## 历史资料 · 第一批直线路径采集指南
+
+以下记录针对 `ground_008` 和直线路径。99% 进度、2 s 保持、旧配置及 upload02 回传模板仅适用于该次任务。
+
+当时的目标是在 wheeltec05 上完成一次无攻击的全程变道，记录回正、稳定保持和停车。首批实测结果见 [ground_008 试跑记录](20261216_upload01/README.md) · [实车轨迹图](20261216_upload01/analysis/ground_008.png) · [现场硬件记录](20261216_upload01/wheeltec05.docx)。
 
 **现场用表** [单次试验记录](templates/run_record.md) · [批次汇总 CSV](templates/experiment_summary.csv) · [给另一台电脑 Codex 的回传指令](templates/CODEX_UPLOAD_zh.txt)
 

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "isolated_master": "http://127.0.0.1:49137",
+  "physical_hardware_connected": false,
+  "ros_version": 1,
+  "command_mode": "speed_yaw_rate",
+  "wheelbase_m": 0.32,
+  "path_type": "circle",
+  "explicit_arming": true,
+  "hung_policy_stops_and_latches": true,
+  "lost_mocap_stops": true,
+  "explicit_stop_stops_and_latches": true,
+  "output_samples": 146,
+  "max_mock_speed_mps": 0.033222826199926205,
+  "r1_feedforward_rad": 0.3097029445424562,
+  "circle_guard_fields_verified": true,
+  "angular_z_matches_selected_units": true,
+  "angular_z_max_absolute_error": 0.0
+}

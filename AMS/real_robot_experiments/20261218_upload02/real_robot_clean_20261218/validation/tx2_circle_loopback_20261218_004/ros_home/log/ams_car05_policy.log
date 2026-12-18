@@ -1,0 +1,25 @@
+[rospy.client][INFO] 2026-12-18 20:34:45,211: init_node, name[/ams_car05_policy], pid[19038]
+[xmlrpc][INFO] 2026-12-18 20:34:45,213: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-18 20:34:45,214: Started XML-RPC server [http://127.0.0.1:43057/]
+[rospy.init][INFO] 2026-12-18 20:34:45,216: ROS Slave URI: [http://127.0.0.1:43057/]
+[rospy.impl.masterslave][INFO] 2026-12-18 20:34:45,216: _ready: http://127.0.0.1:43057/
+[rospy.registration][INFO] 2026-12-18 20:34:45,218: Registering with master node http://127.0.0.1:46207
+[xmlrpc][INFO] 2026-12-18 20:34:45,219: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-18 20:34:45,316: registered with master
+[rospy.rosout][INFO] 2026-12-18 20:34:45,317: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-12-18 20:34:45,327: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-12-18 20:34:45,330: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-18 20:34:45,381: topic[/ams_loopback_test/mocap] adding connection to [http://127.0.0.1:44831/], count 0
+[rospy.internal][INFO] 2026-12-18 20:34:45,405: topic[/ams_loopback_test/candidate] adding connection to [/ams_car05_guard], count 0
+[rospy.internal][INFO] 2026-12-18 20:34:45,568: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.core][INFO] 2026-12-18 20:34:48,331: signal_shutdown [AMS controller exit]
+[rospy.internal][INFO] 2026-12-18 20:34:48,338: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-12-18 20:34:48,339: topic[/ams_loopback_test/candidate] removing connection to /ams_car05_guard
+[rospy.internal][INFO] 2026-12-18 20:34:48,340: topic[/ams_loopback_test/mocap] removing connection to http://127.0.0.1:44831/
+[rospy.impl.masterslave][INFO] 2026-12-18 20:34:48,344: AMS controller exit
+[rospy.internal][WARNING] 2026-12-18 20:34:48,345: Unknown error initiating TCP/IP socket to 127.0.0.1:40983 (http://127.0.0.1:44831/): Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 563, in connect
+    self.local_endpoint = self.socket.getsockname()
+AttributeError: 'NoneType' object has no attribute 'getsockname'
+
+[rospy.core][INFO] 2026-12-18 20:34:48,933: signal_shutdown [atexit]

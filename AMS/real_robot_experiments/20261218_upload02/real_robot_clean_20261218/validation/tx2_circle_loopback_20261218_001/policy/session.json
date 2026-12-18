@@ -1,0 +1,155 @@
+{
+  "config": {
+    "schema": "ams_single_leader_clean_v1",
+    "attack": "off",
+    "topics": {
+      "mocap": "/ams_loopback_test/mocap",
+      "chassis": "/ams_loopback_test/chassis",
+      "candidate": "/ams_loopback_test/candidate",
+      "estop": "/ams_loopback_test/estop",
+      "status": "/ams_loopback_test/status"
+    },
+    "control": {
+      "rate_hz": 50.0,
+      "max_run_s": 30.0
+    },
+    "hardware": {
+      "command_mode": "speed_yaw_rate",
+      "wheelbase_m": 0.32,
+      "steering_sign": 1,
+      "protocol_confirmed": true,
+      "geometry_confirmed": true,
+      "base_command_timeout_verified": true
+    },
+    "mocap": {
+      "encoding": "quaternion",
+      "yaw_unit": "rad",
+      "expected_frame_id": "world",
+      "origin_world_xy": [
+        1.0,
+        0.0
+      ],
+      "origin_model_xy": [
+        0.0,
+        -1.0
+      ],
+      "path_heading_world_rad": 1.5707963267948966,
+      "marker_to_body_yaw_rad": 0.0,
+      "body_to_marker_xy_m": [
+        0.15,
+        0.0
+      ],
+      "transform_confirmed": true,
+      "timeout_s": 0.2,
+      "max_source_age_s": 0.2,
+      "max_future_s": 0.03,
+      "max_sample_gap_s": 0.2,
+      "velocity_window_s": 0.05,
+      "velocity_filter_tau_s": 0.05,
+      "max_speed_mps": 1.0,
+      "max_yaw_rate_rps": 2.0
+    },
+    "safety": {
+      "command_timeout_s": 0.12,
+      "max_speed_mps": 0.55,
+      "max_steering_rad": 0.5,
+      "max_yaw_rate_rps": 0.35,
+      "max_acceleration_mps2": 0.2,
+      "max_steering_rate_rps": 0.2,
+      "max_tracking_error_m": 0.45,
+      "max_heading_error_rad": 0.5,
+      "vehicle_length_m": 0.42000000000000004,
+      "vehicle_width_m": 0.36,
+      "model_geofence": {
+        "type": "circle",
+        "center_xy": [
+          0.0,
+          0.0
+        ],
+        "radius_m": 3.0
+      },
+      "geofence_confirmed": true,
+      "arm_position_tolerance_m": 0.1,
+      "arm_yaw_tolerance_rad": 0.12,
+      "arm_speed_tolerance_mps": 0.03
+    },
+    "path": {
+      "type": "circle",
+      "center_model_xy": [
+        0.0,
+        0.0
+      ],
+      "start_polar_angle_rad": -1.5707963267948966,
+      "inner_radius_m": 1.0,
+      "outer_radius_m": 2.0,
+      "guide_arc_m": 1.0,
+      "transition_angle_rad": 3.9968039870670147,
+      "speed_reference_radius_m": 2.0,
+      "speed_scale": 1.0416667,
+      "centerline_shield_enabled": false
+    }
+  },
+  "model": {
+    "schema": "ams_leader_numpy_v1",
+    "obs_dim": 11,
+    "act_dim": 2,
+    "agent_index": 0,
+    "sizes": [
+      11,
+      256,
+      256,
+      2
+    ],
+    "activation": "ELU(alpha=1)",
+    "inference": "deterministic Gaussian mean; no sampling, teacher, critic or online updates",
+    "weights_sha256": "d91a533d3294a834954d54062bbd4eb91bbcbb61d1bc8b11b72468bc8a24747e",
+    "checkpoint": "/home/cnc/SSD_1T/xzw/IsaacLab-main/logs/rsl_rl/platoon_happo/2026-10-29_00-17-09_ackermann_completion_20261027_s0_happo_meta_ams_hard_b_r1_happo_meta_ams/model_final.pt",
+    "checkpoint_sha256": "7956bb7960862b12cd26808cf4c526e5b85fe6dcb2779355cf502ff2ef234026",
+    "env_yaml_sha256": "9a82e8cdb746f3ce7265da0ed700ed3bb6edbae51dbc585c7e2d5ee02739be70",
+    "actor_source_sha256": "f39f70cce1006e3429a2ad8e60786487bf6beac8361f23eaff2b06df91b216cd",
+    "profile": {
+      "action_clip": 0.4,
+      "max_speed_mps": 1.2,
+      "max_steering_rad": 0.32,
+      "simulation_wheelbase_m": 0.14325,
+      "nominal_control_dt_s": 0.02,
+      "path": {
+        "start_x": -7.75,
+        "length_m": 6.0,
+        "start_y": -0.065,
+        "end_y": -1.16
+      },
+      "shield": {
+        "enabled": true,
+        "lateral_tol": 0.035,
+        "centerline_turn_gain": 0.28,
+        "centerline_turn_clip": 0.08,
+        "centerline_turn_sign": 1.0
+      },
+      "completion": {
+        "progress": 0.99,
+        "lateral_m": 0.12,
+        "heading_rad": 0.12,
+        "dwell_s": 2.0
+      }
+    }
+  },
+  "role": "policy",
+  "ros": 1,
+  "execute": false,
+  "runtime_identity": "ams_clean_a5fbe653438a23ca0ecef748dd3df0ea13b54fb905e325005f551db1e5cf2669",
+  "started_wall_time": 1797594943.4388266,
+  "argv": [
+    "~/SD/AMS/real_robot_clean_20261218/run_node.py",
+    "policy",
+    "--ros",
+    "1",
+    "--config",
+    "~/SD/AMS/real_robot_clean_20261218/validation/tx2_circle_loopback_20261218_001/SYNTHETIC_TEST_ONLY.json",
+    "--model",
+    "~/SD/AMS/real_robot_clean_20261218/models/meta_ams_s0_leader",
+    "--log-dir",
+    "~/SD/AMS/real_robot_clean_20261218/validation/tx2_circle_loopback_20261218_001/policy"
+  ],
+  "status": "started"
+}

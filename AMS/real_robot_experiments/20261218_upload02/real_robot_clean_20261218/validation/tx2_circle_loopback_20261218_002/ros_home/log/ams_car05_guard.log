@@ -1,0 +1,45 @@
+[rospy.client][INFO] 2026-12-18 19:57:22,429: init_node, name[/ams_car05_guard], pid[15775]
+[xmlrpc][INFO] 2026-12-18 19:57:22,430: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-18 19:57:22,431: Started XML-RPC server [http://127.0.0.1:34569/]
+[rospy.init][INFO] 2026-12-18 19:57:22,432: ROS Slave URI: [http://127.0.0.1:34569/]
+[rospy.impl.masterslave][INFO] 2026-12-18 19:57:22,432: _ready: http://127.0.0.1:34569/
+[rospy.registration][INFO] 2026-12-18 19:57:22,435: Registering with master node http://127.0.0.1:54049
+[xmlrpc][INFO] 2026-12-18 19:57:22,435: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-18 19:57:22,533: registered with master
+[rospy.rosout][INFO] 2026-12-18 19:57:22,534: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-12-18 19:57:22,546: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-12-18 19:57:22,550: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-18 19:57:22,610: topic[/ams_loopback_test/chassis] adding connection to [/ams_loopback_harness_15735_1797595041030], count 0
+[rospy.internal][INFO] 2026-12-18 19:57:22,616: topic[/ams_loopback_test/mocap] adding connection to [http://127.0.0.1:42717/], count 0
+[rospy.internal][INFO] 2026-12-18 19:57:22,714: topic[/ams_loopback_test/candidate] adding connection to [http://127.0.0.1:42669/], count 0
+[rospy.internal][INFO] 2026-12-18 19:57:22,813: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][ERROR] 2026-12-18 19:57:25,059: Unable to initiate TCP/IP socket to 127.0.0.1:41615 (http://127.0.0.1:42669/): Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 562, in connect
+    self.read_header()
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 657, in read_header
+    self._validate_header(read_ros_handshake_header(sock, self.read_buff, self.protocol.buff_size))
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 600, in _validate_header
+    raise TransportInitError("remote error reported: %s"%header['error'])
+rospy.exceptions.TransportInitError: remote error reported: node shutting down
+
+[rospy.core][INFO] 2026-12-18 19:57:25,893: signal_shutdown [AMS controller exit]
+[rospy.internal][INFO] 2026-12-18 19:57:25,904: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-12-18 19:57:25,904: topic[/ams_loopback_test/chassis] removing connection to /ams_loopback_harness_15735_1797595041030
+[rospy.internal][INFO] 2026-12-18 19:57:25,905: topic[/ams_loopback_test/mocap] removing connection to http://127.0.0.1:42717/
+[rospy.internal][WARNING] 2026-12-18 19:57:25,907: Unknown error initiating TCP/IP socket to 127.0.0.1:45023 (http://127.0.0.1:42717/): Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 562, in connect
+    self.read_header()
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 657, in read_header
+    self._validate_header(read_ros_handshake_header(sock, self.read_buff, self.protocol.buff_size))
+AttributeError: 'NoneType' object has no attribute 'buff_size'
+
+[rospy.topics][ERROR] 2026-12-18 19:57:25,909: Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/topics.py", line 326, in close
+    c.close()
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 846, in close
+    self.socket.close()
+AttributeError: 'NoneType' object has no attribute 'close'
+
+[rospy.internal][INFO] 2026-12-18 19:57:25,910: topic[/ams_loopback_test/candidate] removing connection to http://127.0.0.1:42669/
+[rospy.impl.masterslave][INFO] 2026-12-18 19:57:25,911: AMS controller exit
+[rospy.core][INFO] 2026-12-18 19:57:26,500: signal_shutdown [atexit]

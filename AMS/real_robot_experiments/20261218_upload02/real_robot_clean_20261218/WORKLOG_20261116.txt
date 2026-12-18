@@ -1,0 +1,26 @@
+
+
+### 2026-11-16T11:56:01+08:00 Meta-AMS 单车 clean 实车接口与通信验证
+
+- 用户提供硬件：Ackermann、前轮舵机、TX2+STM32、动捕实时坐标、ROS1/ROS2待定；同意先单车clean。已读取用户MATLAB参考 https://raw.githubusercontent.com/hs997/densact/dddbe56bdcbb55688deec7657a3d234a8490440e/AMS/Proposed_methodROS0724.m，原文件SHA256=33f56207b6ca29950bdde3c7714e35ebbfd77f9024d6d1684f7b91256f08a064。旧代码订阅/mocap_position_05，Position.Z实际用作yaw，发/wheeltec_05/cmd_vel的Linear.X/Angular.Z。d=0.25不是已确认轴距，旧控制增益2.2/0.7及旧限值未搬入新策略。
+- 已异步询问Angular.Z究竟rad/s还是rad、实车轴距和Pose.Z约定，尚未收到答复；本轮没有连接实车。软件急停与底盘独立断令停车分开，未获得STM32固件，不能声称已实现/验证硬件急停或断令停车。
+- 新增 deploy/ams_real/：core.py、run_node.py、ros_io.py、stop_keyboard.py、export_policy.py、benchmark.py、config/single_car_clean.json、测试和中文README。只部署训练actor[0]的11D领车输入，不伪造前车；固定actor推理，无在线训练/teacher/AMS双Q更新。真值坐标变换及速度估计→观测→actor→原centerline shield→独立guard。ROS1/ROS2适配；ROS2尚未联调。
+- 原动作链明确为归一化[v,delta]，clip±0.4→centerline shield→clip±0.4→乘1.2m/s和0.32rad。底盘若需要yaw_rate，使用实测L换算v*tan(delta)/L；默认模式unconfirmed、L=null，不能启动真实输出。软件监督另加调试限速0.15m/s、转角/变化率限制、车体矩形边界、数据/策略超时、锁定停车和显式arm；这些不是实车已验证阈值，也与原仿真完整执行协议有差别。
+- 导出s0最终checkpoint logs/rsl_rl/platoon_happo/2026-10-29_00-17-09_ackermann_completion_20261027_s0_happo_meta_ams_hard_b_r1_happo_meta_ams/model_final.pt，SHA256=7956bb7960862b12cd26808cf4c526e5b85fe6dcb2779355cf502ff2ef234026。模型bundle deploy/ams_real/models/meta_ams_s0_leader/，actor.npz SHA256=d91a533d3294a834954d54062bbd4eb91bbcbb61d1bc8b11b72468bc8a24747e；导出后在4096输入上与实际PyTorch actor均值对照最大误差5.245208740234375e-06，通过1e-5容差。实车运行只需NumPy和正确ROS Python绑定。
+- 代码版本核查：6份工作源码均与logs/ackermann_completion_20261027/source_snapshot及queue_manifest.json中SHA一致，覆盖观测、轨迹、shield、动作适配、actor、wrapper。CPU AST抽取原函数体，使用模拟环境张量/平面四元数工具核验3499个历史hard-b状态和2048个合成状态；最大观测误差1.383945345878601e-06、后处理归一化动作误差2.8312206268310547e-07、物理动作误差8.940696716308594e-08。历史hard-b状态只作clean函数一致性输入，不是新clean rollout或实车结果。
+- 验证命令：python3 deploy/ams_real/export_policy.py --checkpoint <上述checkpoint> --expected-sha256 7956bb7960862b12cd26808cf4c526e5b85fe6dcb2779355cf502ff2ef234026 --source-root . --output deploy/ams_real/models/meta_ams_s0_leader；python3 deploy/ams_real/tests/test_core.py；OPENBLAS_NUM_THREADS=1 /home/cnc/Downloads/ENTER/envs/opencda/bin/python3.7 deploy/ams_real/tests/test_core.py。两种Python环境各25测试通过，覆盖定位/时间戳/坐标、动作单位、源时间超时、策略中断、guard超时、边界、停车锁定、限幅和单车完成。运行文件Python3.6语法检查通过，但没有在实际TX2/Python3.6环境实测。
+- 源码验证命令：python3 deploy/ams_real/tests/validate_against_source.py --source-root . --queue-root logs/ackermann_completion_20261027 --trajectory /home/cnc/Desktop/AMS/results_20261102/evidence/representative_s0_hard_b/trajectory_env0.csv --model deploy/ams_real/models/meta_ams_s0_leader --output deploy/ams_real/validation/source_parity_20261116。详见source_parity.json与offline_candidates.csv，原数据未改。
+- ROS1集成命令：python3 deploy/ams_real/tests/ros1_loopback.py --output /home/cnc/SSD_1T/xzw/ams_runtime/ros1_loopback_20261116_r1。独立master http://127.0.0.1:32791、/ams_loopback_test/私有话题、合成定位/轴距/确认字段；不接任何底盘。113条mock输出；显式启动前为零、SIGSTOP策略后停车且恢复后不自启、动捕停止后停车、stop服务锁定均通过。所有本轮ROS进程已退出回收，复查无残留。本测试不证明真实制动/硬件急停有效。
+- 服务器benchmark：python3 deploy/ams_real/benchmark.py --model deploy/ams_real/models/meta_ams_s0_leader；2000样本，x86_64中位0.042369ms、p99=0.050078ms，不含ROS和TX2性能。默认配置运行guard --execute预检按预期exit2，发生在ROS init/发布器创建前。
+- 交付目录 /home/cnc/Desktop/AMS/real_robot_clean_20261116，单独zip /home/cnc/Desktop/AMS_real_robot_clean_20261116.zip，包含运行代码、actor、模板配置、原MATLAB通信参考、验证记录、中文操作手册和文件哈希。没有修改论文、历史训练代码/参数/checkpoint/结果，也没有启动新训练、Isaac仿真或实车实验；原论文统计不变。
+- 下一步：确认实车输出语义、L、ROS版本/环境、动捕采集时间及坐标/标记偏置、实测车体/场地和底盘断令停车；先在TX2跑离线测试和shadow，再做现场方向/停止验证及低速领车clean。后续两车/五车恢复各自actor及完整观测后再做应用层有界攻击，并保持独立真值/停车链路。单车clean不能冒称五车协同或混合攻击验证。
+
+
+### 2026-11-16T12:37:03+08:00 按用户指定更新 ROS1、转角rad、暂定轴距0.30m
+
+- 用户回复“rad吧，轴距你先按照30cm，然后按照ros1”。已据此更新deploy/ams_real/config/single_car_clean.json：command_mode=speed_steering_angle、wheelbase_m=0.30；run_node.py/stop_keyboard.py原本默认--ros 1，沿用ROS1。转角模式下底盘Linear.X=v[m/s]、Angular.Z=delta[rad]，不执行yaw_rate换算；L用于guard转弯角速度限幅。未更改训练权重、仿真原始轴距0.14325m、速度/转角反归一化尺度或原实验结果。
+- 将“rad吧”和“先按30cm”记录为接入参数假设；不冒称实际固件语义/实测轴距已经确认，protocol_confirmed/geometry_confirmed等现场状态仍false。发现原模板车体长0.24m小于暂定轴距0.30m，未猜测新车长；Guard.arming_problem新增vehicle_length_smaller_than_wheelbase检查。测试假车车长设0.40m仅供回环，不写入实车模板。
+- 更新README_zh.txt，明确ROS1/转角模式、当前配置与历史验证的区别；修正tests/ros1_loopback.py读取实际所选command_mode/wheelbase，不再硬编码yaw_rate和0.25m，并核验ROS实际收到的命令与guard日志一致、第二通道单位符合所选模式。新增一项不可能车体几何的拒绝启动测试。
+- 执行OPENBLAS_NUM_THREADS=1 python3 deploy/ams_real/tests/test_core.py：26项通过。执行python3 deploy/ams_real/tests/ros1_loopback.py --output /home/cnc/SSD_1T/xzw/ams_runtime/ros1_loopback_20261116_rad_030m_r2：隔离master http://127.0.0.1:46189、ROS1、转角模式、0.30m；113条mock输出，Angular.Z与delta最大误差0；显式arm、策略挂起锁定停车、动捕断流停车、stop服务均通过。没有接入真实小车，没有实车训练/攻击实验。原来的源码/actor对照报告保留，不重复未修改网络的验证。
+- 新验证证据deploy/ams_real/validation/ros1_rad_030m_r2/，包含参数、源码SHA、mock指令CSV和结果。桌面资料仍为/home/cnc/Desktop/AMS/real_robot_clean_20261116，另存新ZIP /home/cnc/Desktop/AMS_real_robot_clean_20261116_ros1_rad_030m_r2.zip；旧ZIP保持原样。Git继续只同步资料分支AMS/real_robot_clean_20261116/，不混入主训练工作区其他修改。
+- 下一步：TX2的ROS1环境下进行shadow，核对动捕坐标/时间戳、舵机转角方向及底盘断令停车；车体长宽与场地仍需实测，参数确认后再做低速单车clean。当前未获实车连接信息，不自动向车辆发控制命令。

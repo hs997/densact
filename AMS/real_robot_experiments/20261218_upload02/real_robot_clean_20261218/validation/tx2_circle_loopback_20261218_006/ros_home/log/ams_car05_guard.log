@@ -1,0 +1,31 @@
+[rospy.client][INFO] 2026-12-18 21:11:43,199: init_node, name[/ams_car05_guard], pid[27631]
+[xmlrpc][INFO] 2026-12-18 21:11:43,200: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-18 21:11:43,201: Started XML-RPC server [http://127.0.0.1:43651/]
+[rospy.impl.masterslave][INFO] 2026-12-18 21:11:43,203: _ready: http://127.0.0.1:43651/
+[rospy.init][INFO] 2026-12-18 21:11:43,203: ROS Slave URI: [http://127.0.0.1:43651/]
+[rospy.registration][INFO] 2026-12-18 21:11:43,206: Registering with master node http://127.0.0.1:46175
+[xmlrpc][INFO] 2026-12-18 21:11:43,207: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-18 21:11:43,306: registered with master
+[rospy.rosout][INFO] 2026-12-18 21:11:43,307: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-12-18 21:11:43,317: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-12-18 21:11:43,321: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-18 21:11:43,383: topic[/ams_loopback_test/mocap] adding connection to [http://127.0.0.1:40899/], count 0
+[rospy.internal][INFO] 2026-12-18 21:11:43,394: topic[/ams_loopback_test/candidate] adding connection to [http://127.0.0.1:46501/], count 0
+[rospy.internal][INFO] 2026-12-18 21:11:43,457: topic[/ams_loopback_test/chassis] adding connection to [/ams_loopback_harness_27581_1797599501800], count 0
+[rospy.internal][INFO] 2026-12-18 21:11:43,550: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][ERROR] 2026-12-18 21:11:52,493: Unable to initiate TCP/IP socket to 127.0.0.1:38129 (http://127.0.0.1:46501/): Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 562, in connect
+    self.read_header()
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 657, in read_header
+    self._validate_header(read_ros_handshake_header(sock, self.read_buff, self.protocol.buff_size))
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 600, in _validate_header
+    raise TransportInitError("remote error reported: %s"%header['error'])
+rospy.exceptions.TransportInitError: remote error reported: node shutting down
+
+[rospy.core][INFO] 2026-12-18 21:11:53,362: signal_shutdown [AMS controller exit]
+[rospy.internal][INFO] 2026-12-18 21:11:53,374: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-12-18 21:11:53,375: topic[/ams_loopback_test/chassis] removing connection to /ams_loopback_harness_27581_1797599501800
+[rospy.internal][INFO] 2026-12-18 21:11:53,375: topic[/ams_loopback_test/mocap] removing connection to http://127.0.0.1:40899/
+[rospy.internal][INFO] 2026-12-18 21:11:53,376: topic[/ams_loopback_test/candidate] removing connection to http://127.0.0.1:46501/
+[rospy.impl.masterslave][INFO] 2026-12-18 21:11:53,377: AMS controller exit
+[rospy.core][INFO] 2026-12-18 21:11:53,965: signal_shutdown [atexit]

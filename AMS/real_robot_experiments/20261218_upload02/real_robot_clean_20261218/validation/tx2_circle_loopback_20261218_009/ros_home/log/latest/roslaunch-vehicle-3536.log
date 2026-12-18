@@ -1,0 +1,86 @@
+[roslaunch][INFO] 2026-12-18 23:09:21,386: Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+[roslaunch][INFO] 2026-12-18 23:09:21,411: Done checking log file disk usage. Usage is <1GB.
+[roslaunch][INFO] 2026-12-18 23:09:21,411: roslaunch starting with args ['roscore', '--core', '-p', '52815']
+[roslaunch][INFO] 2026-12-18 23:09:21,411: roslaunch env is [environment removed for publication]
+[roslaunch][INFO] 2026-12-18 23:09:21,412: starting in server mode
+[roslaunch.parent][INFO] 2026-12-18 23:09:21,412: starting roslaunch parent run
+[roslaunch][INFO] 2026-12-18 23:09:21,413: loading roscore config file /opt/ros/melodic/etc/ros/roscore.xml
+[roslaunch][INFO] 2026-12-18 23:09:22,917: Added core node of type [rosout/rosout] in namespace [/]
+[roslaunch.pmon][INFO] 2026-12-18 23:09:22,918: start_process_monitor: creating ProcessMonitor
+[roslaunch.pmon][INFO] 2026-12-18 23:09:22,918: created process monitor <ProcessMonitor(ProcessMonitor-1, initial daemon)>
+[roslaunch.pmon][INFO] 2026-12-18 23:09:22,919: start_process_monitor: ProcessMonitor started
+[roslaunch.parent][INFO] 2026-12-18 23:09:22,919: starting parent XML-RPC server
+[roslaunch.server][INFO] 2026-12-18 23:09:22,919: starting roslaunch XML-RPC server
+[roslaunch.server][INFO] 2026-12-18 23:09:22,920: waiting for roslaunch XML-RPC server to initialize
+[xmlrpc][INFO] 2026-12-18 23:09:22,920: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-18 23:09:22,921: Started XML-RPC server [http://127.0.0.1:38563/]
+[xmlrpc][INFO] 2026-12-18 23:09:22,922: xml rpc node: starting XML-RPC server
+[roslaunch][INFO] 2026-12-18 23:09:22,935: started roslaunch server http://127.0.0.1:38563/
+[roslaunch.parent][INFO] 2026-12-18 23:09:22,936: ... parent XML-RPC server started
+[roslaunch][INFO] 2026-12-18 23:09:22,936: master.is_running[http://127.0.0.1:52815/]
+[roslaunch][INFO] 2026-12-18 23:09:22,940: auto-starting new master
+[roslaunch][INFO] 2026-12-18 23:09:22,940: create_master_process: rosmaster, /opt/ros/melodic/share/ros, 52815, 3, None, False
+[roslaunch][INFO] 2026-12-18 23:09:22,940: process[master]: launching with args [['rosmaster', '--core', '-p', '52815', '-w', '3']]
+[roslaunch.pmon][INFO] 2026-12-18 23:09:22,940: ProcessMonitor.register[master]
+[roslaunch.pmon][INFO] 2026-12-18 23:09:22,941: ProcessMonitor.register[master] complete
+[roslaunch][INFO] 2026-12-18 23:09:22,941: process[master]: starting os process
+[roslaunch][INFO] 2026-12-18 23:09:22,941: process[master]: start w/ args [['rosmaster', '--core', '-p', '52815', '-w', '3', '__log:=~/SD/AMS/real_robot_clean_20261218/validation/tx2_circle_loopback_20261218_009/ros_home/log/00c9df2c-faf5-11f1-a176-000000000000/master.log']]
+[roslaunch][INFO] 2026-12-18 23:09:22,941: process[master]: cwd will be [~/SD/AMS/real_robot_clean_20261218/validation/tx2_circle_loopback_20261218_009/ros_home]
+[roslaunch][INFO] 2026-12-18 23:09:22,966: process[master]: started with pid [3546]
+[roslaunch][INFO] 2026-12-18 23:09:22,966: master.is_running[http://127.0.0.1:52815/]
+[roslaunch][INFO] 2026-12-18 23:09:23,068: master.is_running[http://127.0.0.1:52815/]
+[roslaunch][INFO] 2026-12-18 23:09:23,169: master.is_running[http://127.0.0.1:52815/]
+[roslaunch][INFO] 2026-12-18 23:09:23,270: master.is_running[http://127.0.0.1:52815/]
+[roslaunch][INFO] 2026-12-18 23:09:23,372: master.is_running[http://127.0.0.1:52815/]
+[roslaunch][INFO] 2026-12-18 23:09:23,473: master.is_running[http://127.0.0.1:52815/]
+[roslaunch][INFO] 2026-12-18 23:09:23,477: master.is_running[http://127.0.0.1:52815/]
+[roslaunch][INFO] 2026-12-18 23:09:23,482: ROS_MASTER_URI=http://127.0.0.1:52815/
+[roslaunch][INFO] 2026-12-18 23:09:23,485: setting /run_id to 00c9df2c-faf5-11f1-a176-000000000000
+[roslaunch][INFO] 2026-12-18 23:09:23,488: setting /roslaunch/uris/host_127_0_0_1__38563' to http://127.0.0.1:38563/
+[roslaunch][INFO] 2026-12-18 23:09:23,492: ... preparing to launch node of type [rosout/rosout]
+[roslaunch][INFO] 2026-12-18 23:09:23,493: create_node_process: package[rosout] type[rosout] machine[Machine(name[] env_loader[None] address[localhost] ssh_port[22] user[None] assignable[True] timeout[10.0])] master_uri[http://127.0.0.1:52815/]
+[roslaunch][INFO] 2026-12-18 23:09:23,494: process[rosout-1]: env[[environment removed for publication]
+[roslaunch][INFO] 2026-12-18 23:09:23,610: process[rosout-1]: args[[u'/opt/ros/melodic/lib/rosout/rosout', u'__name:=rosout']]
+[roslaunch][INFO] 2026-12-18 23:09:23,610: ... created process [rosout-1]
+[roslaunch.pmon][INFO] 2026-12-18 23:09:23,611: ProcessMonitor.register[rosout-1]
+[roslaunch.pmon][INFO] 2026-12-18 23:09:23,611: ProcessMonitor.register[rosout-1] complete
+[roslaunch][INFO] 2026-12-18 23:09:23,611: ... registered process [rosout-1]
+[roslaunch][INFO] 2026-12-18 23:09:23,611: process[rosout-1]: starting os process
+[roslaunch][INFO] 2026-12-18 23:09:23,612: process[rosout-1]: start w/ args [[u'/opt/ros/melodic/lib/rosout/rosout', u'__name:=rosout', u'__log:=~/SD/AMS/real_robot_clean_20261218/validation/tx2_circle_loopback_20261218_009/ros_home/log/00c9df2c-faf5-11f1-a176-000000000000/rosout-1.log']]
+[roslaunch][INFO] 2026-12-18 23:09:23,612: process[rosout-1]: cwd will be [~/SD/AMS/real_robot_clean_20261218/validation/tx2_circle_loopback_20261218_009/ros_home]
+[roslaunch][INFO] 2026-12-18 23:09:23,641: process[rosout-1]: started with pid [3558]
+[roslaunch][INFO] 2026-12-18 23:09:23,642: ... successfully launched [rosout-1]
+[roslaunch][INFO] 2026-12-18 23:09:23,642: load_parameters starting ...
+[roslaunch][INFO] 2026-12-18 23:09:23,650: ... load_parameters complete
+[roslaunch][INFO] 2026-12-18 23:09:23,651: launch_nodes: launching local nodes ...
+[roslaunch][INFO] 2026-12-18 23:09:23,651: ... launch_nodes complete
+[roslaunch.pmon][INFO] 2026-12-18 23:09:23,652: registrations completed <ProcessMonitor(ProcessMonitor-1, started daemon 548086079984)>
+[roslaunch.parent][INFO] 2026-12-18 23:09:23,652: ... roslaunch parent running, waiting for process exit
+[roslaunch][INFO] 2026-12-18 23:09:23,652: spin
+[roslaunch.pmon][INFO] 2026-12-18 23:09:30,269: ProcessMonitor.shutdown <ProcessMonitor(ProcessMonitor-1, started daemon 548086079984)>
+[roslaunch.pmon][INFO] 2026-12-18 23:09:30,361: ProcessMonitor._post_run <ProcessMonitor(ProcessMonitor-1, started daemon 548086079984)>
+[roslaunch.pmon][INFO] 2026-12-18 23:09:30,363: ProcessMonitor._post_run <ProcessMonitor(ProcessMonitor-1, started daemon 548086079984)>: remaining procs are [<roslaunch.nodeprocess.LocalProcess object at 0x7f9c7a39d0>, <roslaunch.nodeprocess.LocalProcess object at 0x7f9c7a3d90>]
+[roslaunch.pmon][INFO] 2026-12-18 23:09:30,371: ProcessMonitor exit: killing rosout-1
+[roslaunch][INFO] 2026-12-18 23:09:30,372: [rosout-1] killing on exit
+[roslaunch][INFO] 2026-12-18 23:09:30,373: process[rosout-1]: killing os process with pid[3558] pgid[3558]
+[roslaunch][INFO] 2026-12-18 23:09:30,374: [rosout-1] sending SIGINT to pgid [3558]
+[roslaunch][INFO] 2026-12-18 23:09:30,374: [rosout-1] sent SIGINT to pgid [3558]
+[roslaunch][INFO] 2026-12-18 23:09:30,577: process[rosout-1]: SIGINT killed with return value 0
+[roslaunch.pmon][INFO] 2026-12-18 23:09:30,578: ProcessMonitor exit: killing master
+[roslaunch][INFO] 2026-12-18 23:09:30,578: [master] killing on exit
+[roslaunch][INFO] 2026-12-18 23:09:30,579: process[master]: killing os process with pid[3546] pgid[3546]
+[roslaunch][INFO] 2026-12-18 23:09:30,579: [master] sending SIGINT to pgid [3546]
+[roslaunch][INFO] 2026-12-18 23:09:30,579: [master] sent SIGINT to pgid [3546]
+[roslaunch][INFO] 2026-12-18 23:09:30,780: process[master]: SIGINT killed with return value 0
+[roslaunch.pmon][INFO] 2026-12-18 23:09:30,781: ProcessMonitor exit: cleaning up data structures and signals
+[roslaunch.pmon][INFO] 2026-12-18 23:09:30,782: ProcessMonitor exit: pmon has shutdown
+[roslaunch][INFO] 2026-12-18 23:09:30,786: process monitor is done spinning, initiating full shutdown
+[roslaunch][INFO] 2026-12-18 23:09:30,787: runner.stop()
+[roslaunch][INFO] 2026-12-18 23:09:30,787: shutting down processing monitor...
+[roslaunch][INFO] 2026-12-18 23:09:30,787: shutting down processing monitor <ProcessMonitor(ProcessMonitor-1, stopped daemon 548086079984)>
+[roslaunch.pmon][INFO] 2026-12-18 23:09:30,788: ProcessMonitor.shutdown <ProcessMonitor(ProcessMonitor-1, stopped daemon 548086079984)>
+[roslaunch][INFO] 2026-12-18 23:09:30,788: ... shutting down processing monitor complete
+[roslaunch][INFO] 2026-12-18 23:09:30,788: done
+[roslaunch.pmon][INFO] 2026-12-18 23:09:30,789: ProcessMonitor.shutdown <ProcessMonitor(ProcessMonitor-1, stopped daemon 548086079984)>
+[rospy.core][INFO] 2026-12-18 23:09:30,789: signal_shutdown [atexit]

@@ -1,0 +1,5 @@
+
+
+1797595040.768917004  Node Startup
+1797595045.069404125 WARN /ams_loopback_harness_15735_1797595041030 [tcpros_base.py:355(TCPROSServer._tcp_server_callback)] [topics: /rosout, /ams_loopback_test/chassis, /ams_loopback_test/mocap] Inbound TCP/IP connection failed: connection from sender terminated before handshake header received. 0 bytes were received. Please check sender for additional details.
+1797595045.913038730 WARN /ams_loopback_harness_15735_1797595041030 [tcpros_base.py:355(TCPROSServer._tcp_server_callback)] [topics: /rosout, /ams_loopback_test/chassis, /ams_loopback_test/mocap] Inbound TCP/IP connection failed: connection from sender terminated before handshake header received. 0 bytes were received. Please check sender for additional details.

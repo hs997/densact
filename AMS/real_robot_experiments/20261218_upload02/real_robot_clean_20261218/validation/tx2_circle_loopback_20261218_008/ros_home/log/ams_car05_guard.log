@@ -1,0 +1,36 @@
+[rospy.client][INFO] 2026-12-18 22:56:39,139: init_node, name[/ams_car05_guard], pid[2455]
+[xmlrpc][INFO] 2026-12-18 22:56:39,141: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-18 22:56:39,142: Started XML-RPC server [http://127.0.0.1:34989/]
+[rospy.init][INFO] 2026-12-18 22:56:39,144: ROS Slave URI: [http://127.0.0.1:34989/]
+[rospy.impl.masterslave][INFO] 2026-12-18 22:56:39,144: _ready: http://127.0.0.1:34989/
+[rospy.registration][INFO] 2026-12-18 22:56:39,147: Registering with master node http://127.0.0.1:50605
+[xmlrpc][INFO] 2026-12-18 22:56:39,147: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-18 22:56:39,245: registered with master
+[rospy.rosout][INFO] 2026-12-18 22:56:39,246: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-12-18 22:56:39,265: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-12-18 22:56:39,268: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-18 22:56:39,325: topic[/ams_loopback_test/mocap] adding connection to [http://127.0.0.1:36827/], count 0
+[rospy.internal][INFO] 2026-12-18 22:56:39,336: topic[/ams_loopback_test/candidate] adding connection to [http://127.0.0.1:38221/], count 0
+[rospy.internal][INFO] 2026-12-18 22:56:39,411: topic[/ams_loopback_test/chassis] adding connection to [/ams_loopback_harness_2418_1797605797750], count 0
+[rospy.internal][INFO] 2026-12-18 22:56:39,507: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][WARNING] 2026-12-18 22:56:42,415: Unknown error initiating TCP/IP socket to 127.0.0.1:45679 (http://127.0.0.1:38221/): Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 562, in connect
+    self.read_header()
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 657, in read_header
+    self._validate_header(read_ros_handshake_header(sock, self.read_buff, self.protocol.buff_size))
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rosgraph/network.py", line 357, in read_ros_handshake_header
+    d = sock.recv(buff_size)
+ConnectionResetError: [Errno 104] Connection reset by peer
+
+[rospy.internal][INFO] 2026-12-18 22:56:42,415: topic[/ams_loopback_test/candidate] removing connection to http://127.0.0.1:38221/
+[rospy.core][INFO] 2026-12-18 22:56:43,281: signal_shutdown [AMS controller exit]
+[rospy.internal][INFO] 2026-12-18 22:56:43,301: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-12-18 22:56:43,302: topic[/ams_loopback_test/chassis] removing connection to /ams_loopback_harness_2418_1797605797750
+[rospy.internal][INFO] 2026-12-18 22:56:43,304: topic[/ams_loopback_test/mocap] removing connection to http://127.0.0.1:36827/
+[rospy.impl.masterslave][INFO] 2026-12-18 22:56:43,305: AMS controller exit
+[rospy.internal][WARNING] 2026-12-18 22:56:43,306: Unknown error initiating TCP/IP socket to 127.0.0.1:35265 (http://127.0.0.1:36827/): Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 563, in connect
+    self.local_endpoint = self.socket.getsockname()
+AttributeError: 'NoneType' object has no attribute 'getsockname'
+
+[rospy.core][INFO] 2026-12-18 22:56:43,893: signal_shutdown [atexit]

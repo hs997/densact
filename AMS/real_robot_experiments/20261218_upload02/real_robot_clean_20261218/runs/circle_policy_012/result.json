@@ -1,0 +1,11 @@
+{
+  "ended_wall_time": 1797606779.5961301,
+  "status": "stopped",
+  "error": null,
+  "role": "policy",
+  "execute": false,
+  "final_guard_mode": "STOPPED",
+  "final_guard_reason": "invalid_mocap: Mocap timestamp repeated/reversed or sample gap too large",
+  "single_vehicle_completed": false,
+  "partial_data_preserved": true
+}

@@ -1,0 +1,30 @@
+... logging to ~/SD/AMS/real_robot_clean_20261218/validation/tx2_circle_loopback_20261218_003/ros_home/log/7ff40018-fada-11f1-98f1-000000000000/roslaunch-vehicle-16007.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;roscore
+[1mstarted roslaunch server http://127.0.0.1:36051/[0m
+ros_comm version 1.14.9
+
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: melodic
+ * /rosversion: 1.14.9
+
+NODES
+
+auto-starting new master
+[1mprocess[master]: started with pid [16019][0m
+[1mROS_MASTER_URI=http://127.0.0.1:49137/[0m
+]2;roscore http://127.0.0.1:49137/
+[1msetting /run_id to 7ff40018-fada-11f1-98f1-000000000000[0m
+[1mprocess[rosout-1]: started with pid [16032][0m
+started core service [/rosout]
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

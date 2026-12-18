@@ -1,0 +1,39 @@
+[rospy.client][INFO] 2026-12-18 22:56:37,884: init_node, name[/ams_loopback_harness_2418_1797605797750], pid[2418]
+[xmlrpc][INFO] 2026-12-18 22:56:37,885: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-18 22:56:37,886: Started XML-RPC server [http://127.0.0.1:36827/]
+[rospy.init][INFO] 2026-12-18 22:56:37,887: ROS Slave URI: [http://127.0.0.1:36827/]
+[rospy.impl.masterslave][INFO] 2026-12-18 22:56:37,887: _ready: http://127.0.0.1:36827/
+[rospy.registration][INFO] 2026-12-18 22:56:37,889: Registering with master node http://127.0.0.1:50605
+[xmlrpc][INFO] 2026-12-18 22:56:37,889: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-18 22:56:37,988: registered with master
+[rospy.rosout][INFO] 2026-12-18 22:56:37,990: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-12-18 22:56:38,000: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-12-18 22:56:38,006: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-18 22:56:38,296: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-12-18 22:56:39,327: topic[/ams_loopback_test/mocap] adding connection to [/ams_car05_policy], count 0
+[rospy.internal][INFO] 2026-12-18 22:56:39,334: topic[/ams_loopback_test/mocap] adding connection to [/ams_car05_guard], count 1
+[rospy.internal][INFO] 2026-12-18 22:56:39,406: topic[/ams_loopback_test/chassis] adding connection to [http://127.0.0.1:34989/], count 0
+[rospy.internal][INFO] 2026-12-18 22:56:42,904: topic[/ams_loopback_test/mocap] removing connection to /ams_car05_policy
+[rospy.internal][INFO] 2026-12-18 22:56:43,306: topic[/ams_loopback_test/mocap] adding connection to [/ams_car05_guard], count 1
+[rospy.internal][INFO] 2026-12-18 22:56:43,307: topic[/ams_loopback_test/mocap] removing connection to /ams_car05_guard
+[rospy.internal][ERROR] 2026-12-18 22:56:43,308: Unable to initiate TCP/IP socket to 127.0.0.1:45163 (http://127.0.0.1:34989/): Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 562, in connect
+    self.read_header()
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 657, in read_header
+    self._validate_header(read_ros_handshake_header(sock, self.read_buff, self.protocol.buff_size))
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 600, in _validate_header
+    raise TransportInitError("remote error reported: %s"%header['error'])
+rospy.exceptions.TransportInitError: remote error reported: node shutting down
+
+[rospy.internal][INFO] 2026-12-18 22:56:43,407: topic[/ams_loopback_test/mocap] removing connection to /ams_car05_guard
+[rospy.internal][WARNING] 2026-12-18 22:56:44,312: Unknown error initiating TCP/IP socket to 127.0.0.1:45163 (http://127.0.0.1:34989/): Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 560, in connect
+    self.socket.connect((dest_addr, dest_port))
+ConnectionRefusedError: [Errno 111] Connection refused
+
+[rospy.internal][INFO] 2026-12-18 22:56:44,313: topic[/ams_loopback_test/chassis] removing connection to http://127.0.0.1:34989/
+[rospy.internal][INFO] 2026-12-18 22:56:44,417: topic[/rosout] removing connection to /rosout
+[rospy.core][INFO] 2026-12-18 22:56:44,755: signal_shutdown [Isolated test complete]
+[rospy.registration][WARNING] 2026-12-18 22:56:44,757: cannot unregister with master due to network issues
+[rospy.impl.masterslave][INFO] 2026-12-18 22:56:44,758: Isolated test complete
+[rospy.core][INFO] 2026-12-18 22:56:45,360: signal_shutdown [atexit]

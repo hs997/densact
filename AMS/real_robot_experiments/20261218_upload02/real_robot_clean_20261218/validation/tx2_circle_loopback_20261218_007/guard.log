@@ -1,0 +1,5 @@
+role=guard ros=1 execute=True identity=ams_clean_80b7b71f0d87085a50e14dcd316792d5a3610271ba5161b6c262b03c69139b37
+Hardware output only from guard --execute, initially DISARMED. Logs: ~/SD/AMS/real_robot_clean_20261218/validation/tx2_circle_loopback_20261218_007/guard
+Waiting for stable mocap data (0.50 s) before experiment...
+WAITING_MOCAP: no stable fresh pose yet
+MOCAP_READY: stable pose received for 0.50 s

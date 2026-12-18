@@ -1,0 +1,11 @@
+{
+  "ended_wall_time": 1797594953.350176,
+  "status": "stopped",
+  "error": null,
+  "role": "guard",
+  "execute": true,
+  "final_guard_mode": "STOPPED",
+  "final_guard_reason": "policy_timeout",
+  "single_vehicle_completed": false,
+  "partial_data_preserved": true
+}

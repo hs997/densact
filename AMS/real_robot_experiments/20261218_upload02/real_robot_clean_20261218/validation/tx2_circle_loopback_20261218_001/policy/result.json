@@ -1,0 +1,11 @@
+{
+  "ended_wall_time": 1797594944.766293,
+  "status": "error",
+  "error": "TypeError(\"unsupported operand type(s) for -: 'float' and 'list'\",)",
+  "role": "policy",
+  "execute": false,
+  "final_guard_mode": "DISARMED",
+  "final_guard_reason": "startup",
+  "single_vehicle_completed": false,
+  "partial_data_preserved": true
+}

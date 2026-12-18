@@ -1,0 +1,20 @@
+[rospy.client][INFO] 2026-12-18 21:13:44,746: init_node, name[/ams_car05_policy], pid[27952]
+[xmlrpc][INFO] 2026-12-18 21:13:44,748: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-18 21:13:44,749: Started XML-RPC server [http://127.0.0.1:40673/]
+[rospy.init][INFO] 2026-12-18 21:13:44,751: ROS Slave URI: [http://127.0.0.1:40673/]
+[rospy.impl.masterslave][INFO] 2026-12-18 21:13:44,751: _ready: http://127.0.0.1:40673/
+[rospy.registration][INFO] 2026-12-18 21:13:44,754: Registering with master node http://127.0.0.1:56355
+[xmlrpc][INFO] 2026-12-18 21:13:44,754: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-18 21:13:44,852: registered with master
+[rospy.rosout][INFO] 2026-12-18 21:13:44,852: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-12-18 21:13:44,863: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-12-18 21:13:44,866: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-18 21:13:44,920: topic[/ams_loopback_test/mocap] adding connection to [http://127.0.0.1:37713/], count 0
+[rospy.internal][INFO] 2026-12-18 21:13:44,939: topic[/ams_loopback_test/candidate] adding connection to [/ams_car05_guard], count 0
+[rospy.internal][INFO] 2026-12-18 21:13:44,989: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.core][INFO] 2026-12-18 21:13:48,217: signal_shutdown [AMS controller exit]
+[rospy.internal][INFO] 2026-12-18 21:13:48,224: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-12-18 21:13:48,224: topic[/ams_loopback_test/candidate] removing connection to /ams_car05_guard
+[rospy.internal][INFO] 2026-12-18 21:13:48,225: topic[/ams_loopback_test/mocap] removing connection to http://127.0.0.1:37713/
+[rospy.impl.masterslave][INFO] 2026-12-18 21:13:48,226: AMS controller exit
+[rospy.core][INFO] 2026-12-18 21:13:48,819: signal_shutdown [atexit]

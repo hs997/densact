@@ -1,0 +1,3 @@
+logging to ~/SD/AMS/real_robot_clean_20261218/validation/tx2_circle_loopback_20261218_003/ros_home/log/7ff40018-fada-11f1-98f1-000000000000/rosout.log
+re-publishing aggregated messages to /rosout_agg
+subscribed to /rosout

@@ -1,0 +1,72 @@
+[rosmaster.main][INFO] 2026-12-18 21:13:42,867: initialization complete, waiting for shutdown
+[rosmaster.main][INFO] 2026-12-18 21:13:42,867: Starting ROS Master Node
+[xmlrpc][INFO] 2026-12-18 21:13:42,869: XML-RPC server binding to 127.0.0.1:56355
+[xmlrpc][INFO] 2026-12-18 21:13:42,869: Started XML-RPC server [http://127.0.0.1:56355/]
+[rosmaster.master][INFO] 2026-12-18 21:13:42,870: Master initialized: port[56355], uri[http://127.0.0.1:56355/]
+[xmlrpc][INFO] 2026-12-18 21:13:42,870: xml rpc node: starting XML-RPC server
+[rosmaster.master][INFO] 2026-12-18 21:13:42,912: +PARAM [/run_id] by /roslaunch
+[rosmaster.master][INFO] 2026-12-18 21:13:42,914: +PARAM [/roslaunch/uris/host_127_0_0_1__43591] by /roslaunch
+[rosmaster.master][INFO] 2026-12-18 21:13:43,085: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 2026-12-18 21:13:43,085: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 2026-12-18 21:13:43,090: +SERVICE [/rosout/get_loggers] /rosout http://127.0.0.1:35427/
+[rosmaster.master][INFO] 2026-12-18 21:13:43,092: +SERVICE [/rosout/set_logger_level] /rosout http://127.0.0.1:35427/
+[rosmaster.master][INFO] 2026-12-18 21:13:43,094: +PUB [/rosout_agg] /rosout http://127.0.0.1:35427/
+[rosmaster.master][INFO] 2026-12-18 21:13:43,099: +SUB [/rosout] /rosout http://127.0.0.1:35427/
+[rosmaster.master][INFO] 2026-12-18 21:13:43,572: +PUB [/rosout] /ams_loopback_harness_27914_1797599623327 http://127.0.0.1:37713/
+[rosmaster.master][INFO] 2026-12-18 21:13:43,578: +SERVICE [/ams_loopback_harness_27914_1797599623327/get_loggers] /ams_loopback_harness_27914_1797599623327 http://127.0.0.1:37713/
+[rosmaster.master][INFO] 2026-12-18 21:13:43,581: +SERVICE [/ams_loopback_harness_27914_1797599623327/set_logger_level] /ams_loopback_harness_27914_1797599623327 http://127.0.0.1:37713/
+[rosmaster.master][INFO] 2026-12-18 21:13:43,588: +SUB [/ams_loopback_test/chassis] /ams_loopback_harness_27914_1797599623327 http://127.0.0.1:37713/
+[rosmaster.master][INFO] 2026-12-18 21:13:43,591: +PUB [/ams_loopback_test/mocap] /ams_loopback_harness_27914_1797599623327 http://127.0.0.1:37713/
+[rosmaster.master][INFO] 2026-12-18 21:13:43,670: publisherUpdate[/rosout] -> http://127.0.0.1:35427/ ['http://127.0.0.1:37713/']
+[rosmaster.master][INFO] 2026-12-18 21:13:43,674: publisherUpdate[/rosout] -> http://127.0.0.1:35427/ ['http://127.0.0.1:37713/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-18 21:13:44,851: +PUB [/rosout] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,858: +SERVICE [/ams_car05_guard/get_loggers] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,861: +PUB [/rosout] /ams_car05_policy http://127.0.0.1:40673/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,862: +SERVICE [/ams_car05_guard/set_logger_level] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,869: +SERVICE [/ams_car05_policy/get_loggers] /ams_car05_policy http://127.0.0.1:40673/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,872: +SERVICE [/ams_car05_policy/set_logger_level] /ams_car05_policy http://127.0.0.1:40673/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,874: publisherUpdate[/rosout] -> http://127.0.0.1:35427/ ['http://127.0.0.1:37713/', 'http://127.0.0.1:37545/']
+[rosmaster.master][INFO] 2026-12-18 21:13:44,877: publisherUpdate[/rosout] -> http://127.0.0.1:35427/ ['http://127.0.0.1:37713/', 'http://127.0.0.1:37545/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-18 21:13:44,877: publisherUpdate[/rosout] -> http://127.0.0.1:35427/ ['http://127.0.0.1:37713/', 'http://127.0.0.1:37545/', 'http://127.0.0.1:40673/']
+[rosmaster.master][INFO] 2026-12-18 21:13:44,878: publisherUpdate[/rosout] -> http://127.0.0.1:35427/ ['http://127.0.0.1:37713/', 'http://127.0.0.1:37545/', 'http://127.0.0.1:40673/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-18 21:13:44,898: +PUB [/ams_loopback_test/chassis] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,901: +PUB [/ams_loopback_test/status] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,903: +PUB [/ams_loopback_test/candidate] /ams_car05_policy http://127.0.0.1:40673/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,907: +SUB [/ams_loopback_test/mocap] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,910: +SUB [/ams_loopback_test/mocap] /ams_car05_policy http://127.0.0.1:40673/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,913: +SUB [/ams_loopback_test/candidate] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,920: +SUB [/ams_loopback_test/estop] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,925: +SERVICE [/ams/car05/arm] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,929: +SERVICE [/ams/car05/stop] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:44,975: publisherUpdate[/ams_loopback_test/chassis] -> http://127.0.0.1:37713/ ['http://127.0.0.1:37545/']
+[rosmaster.master][INFO] 2026-12-18 21:13:44,980: publisherUpdate[/ams_loopback_test/chassis] -> http://127.0.0.1:37713/ ['http://127.0.0.1:37545/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-18 21:13:48,219: -SUB [/ams_loopback_test/mocap] /ams_car05_policy http://127.0.0.1:40673/
+[rosmaster.master][INFO] 2026-12-18 21:13:48,220: -PUB [/rosout] /ams_car05_policy http://127.0.0.1:40673/
+[rosmaster.master][INFO] 2026-12-18 21:13:48,220: -PUB [/ams_loopback_test/candidate] /ams_car05_policy http://127.0.0.1:40673/
+[rosmaster.master][INFO] 2026-12-18 21:13:48,220: -SERVICE [/ams_car05_policy/get_loggers] /ams_car05_policy rosrpc://127.0.0.1:34615
+[rosmaster.master][INFO] 2026-12-18 21:13:48,221: -SERVICE [/ams_car05_policy/set_logger_level] /ams_car05_policy rosrpc://127.0.0.1:34615
+[rosmaster.master][INFO] 2026-12-18 21:13:48,281: publisherUpdate[/rosout] -> http://127.0.0.1:35427/ ['http://127.0.0.1:37713/', 'http://127.0.0.1:37545/']
+[rosmaster.master][INFO] 2026-12-18 21:13:48,283: publisherUpdate[/rosout] -> http://127.0.0.1:35427/ ['http://127.0.0.1:37713/', 'http://127.0.0.1:37545/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-18 21:13:48,283: publisherUpdate[/ams_loopback_test/candidate] -> http://127.0.0.1:37545/ []
+[rosmaster.master][INFO] 2026-12-18 21:13:48,288: publisherUpdate[/ams_loopback_test/candidate] -> http://127.0.0.1:37545/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-18 21:13:49,101: -SUB [/ams_loopback_test/mocap] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:49,101: -SUB [/ams_loopback_test/candidate] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:49,101: -SUB [/ams_loopback_test/estop] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:49,101: -PUB [/rosout] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:49,102: -PUB [/ams_loopback_test/chassis] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:49,102: -PUB [/ams_loopback_test/status] /ams_car05_guard http://127.0.0.1:37545/
+[rosmaster.master][INFO] 2026-12-18 21:13:49,102: -SERVICE [/ams_car05_guard/get_loggers] /ams_car05_guard rosrpc://127.0.0.1:38759
+[rosmaster.master][INFO] 2026-12-18 21:13:49,102: -SERVICE [/ams_car05_guard/set_logger_level] /ams_car05_guard rosrpc://127.0.0.1:38759
+[rosmaster.master][INFO] 2026-12-18 21:13:49,103: -SERVICE [/ams/car05/arm] /ams_car05_guard rosrpc://127.0.0.1:38759
+[rosmaster.master][INFO] 2026-12-18 21:13:49,103: -SERVICE [/ams/car05/stop] /ams_car05_guard rosrpc://127.0.0.1:38759
+[rosmaster.master][INFO] 2026-12-18 21:13:49,186: publisherUpdate[/rosout] -> http://127.0.0.1:35427/ ['http://127.0.0.1:37713/']
+[rosmaster.master][INFO] 2026-12-18 21:13:49,187: publisherUpdate[/rosout] -> http://127.0.0.1:35427/ ['http://127.0.0.1:37713/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-18 21:13:49,187: publisherUpdate[/ams_loopback_test/chassis] -> http://127.0.0.1:37713/ []
+[rosmaster.master][INFO] 2026-12-18 21:13:49,191: publisherUpdate[/ams_loopback_test/chassis] -> http://127.0.0.1:37713/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-18 21:13:50,192: -PUB [/rosout_agg] /rosout http://127.0.0.1:35427/
+[rosmaster.master][INFO] 2026-12-18 21:13:50,194: -SUB [/rosout] /rosout http://127.0.0.1:35427/
+[rosmaster.master][INFO] 2026-12-18 21:13:50,195: -SERVICE [/rosout/get_loggers] /rosout rosrpc://127.0.0.1:52701
+[rosmaster.master][INFO] 2026-12-18 21:13:50,196: -SERVICE [/rosout/set_logger_level] /rosout rosrpc://127.0.0.1:52701
+[rosmaster.main][INFO] 2026-12-18 21:13:50,280: keyboard interrupt, will exit
+[rosmaster.main][INFO] 2026-12-18 21:13:50,281: stopping master...
+[rospy.core][INFO] 2026-12-18 21:13:50,281: signal_shutdown [atexit]

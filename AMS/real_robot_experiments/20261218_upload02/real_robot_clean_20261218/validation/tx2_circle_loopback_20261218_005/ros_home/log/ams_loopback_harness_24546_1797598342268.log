@@ -1,0 +1,41 @@
+[rospy.client][INFO] 2026-12-18 20:52:22,403: init_node, name[/ams_loopback_harness_24546_1797598342268], pid[24546]
+[xmlrpc][INFO] 2026-12-18 20:52:22,404: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-18 20:52:22,405: Started XML-RPC server [http://127.0.0.1:45595/]
+[rospy.init][INFO] 2026-12-18 20:52:22,406: ROS Slave URI: [http://127.0.0.1:45595/]
+[rospy.impl.masterslave][INFO] 2026-12-18 20:52:22,407: _ready: http://127.0.0.1:45595/
+[rospy.registration][INFO] 2026-12-18 20:52:22,408: Registering with master node http://127.0.0.1:49289
+[xmlrpc][INFO] 2026-12-18 20:52:22,408: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-18 20:52:22,507: registered with master
+[rospy.rosout][INFO] 2026-12-18 20:52:22,508: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-12-18 20:52:22,513: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-12-18 20:52:22,516: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-18 20:52:22,796: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-12-18 20:52:23,948: topic[/ams_loopback_test/mocap] adding connection to [/ams_car05_policy], count 0
+[rospy.internal][INFO] 2026-12-18 20:52:23,973: topic[/ams_loopback_test/mocap] adding connection to [/ams_car05_guard], count 1
+[rospy.internal][INFO] 2026-12-18 20:52:24,003: topic[/ams_loopback_test/chassis] adding connection to [http://127.0.0.1:42029/], count 0
+[rospy.internal][INFO] 2026-12-18 20:52:27,002: topic[/ams_loopback_test/mocap] removing connection to /ams_car05_policy
+[rosout][WARNING] 2026-12-18 20:52:27,686: Inbound TCP/IP connection failed: connection from sender terminated before handshake header received. 0 bytes were received. Please check sender for additional details.
+[rospy.internal][WARNING] 2026-12-18 20:52:27,692: Unknown error initiating TCP/IP socket to 127.0.0.1:41195 (http://127.0.0.1:42029/): Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 562, in connect
+    self.read_header()
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 657, in read_header
+    self._validate_header(read_ros_handshake_header(sock, self.read_buff, self.protocol.buff_size))
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rosgraph/network.py", line 357, in read_ros_handshake_header
+    d = sock.recv(buff_size)
+ConnectionResetError: [Errno 104] Connection reset by peer
+
+[rospy.internal][ERROR] 2026-12-18 20:52:27,692: Inbound TCP/IP connection failed:
+Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 327, in _tcp_server_callback
+    header = read_ros_handshake_header(sock, BytesIO(), buff_size)
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rosgraph/network.py", line 359, in read_ros_handshake_header
+    raise ROSHandshakeException("connection from sender terminated before handshake header received. %s bytes were received. Please check sender for additional details."%b.tell())
+rosgraph.network.ROSHandshakeException: connection from sender terminated before handshake header received. 0 bytes were received. Please check sender for additional details.
+
+[rospy.internal][INFO] 2026-12-18 20:52:27,693: topic[/ams_loopback_test/chassis] removing connection to http://127.0.0.1:42029/
+[rospy.internal][INFO] 2026-12-18 20:52:28,003: topic[/ams_loopback_test/mocap] removing connection to /ams_car05_guard
+[rospy.internal][INFO] 2026-12-18 20:52:29,004: topic[/rosout] removing connection to /rosout
+[rospy.core][INFO] 2026-12-18 20:52:29,200: signal_shutdown [Isolated test complete]
+[rospy.registration][WARNING] 2026-12-18 20:52:29,202: cannot unregister with master due to network issues
+[rospy.impl.masterslave][INFO] 2026-12-18 20:52:29,203: Isolated test complete
+[rospy.core][INFO] 2026-12-18 20:52:29,804: signal_shutdown [atexit]

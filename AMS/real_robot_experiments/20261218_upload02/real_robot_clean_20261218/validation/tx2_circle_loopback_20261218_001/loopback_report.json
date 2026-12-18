@@ -1,0 +1,9 @@
+{
+  "passed": false,
+  "isolated_master": "http://127.0.0.1:40227",
+  "physical_hardware_connected": false,
+  "ros_version": 1,
+  "command_mode": "speed_yaw_rate",
+  "wheelbase_m": 0.32,
+  "path_type": "circle"
+}

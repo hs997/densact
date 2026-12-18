@@ -1,0 +1,27 @@
+[rospy.client][INFO] 2026-12-18 19:57:22,467: init_node, name[/ams_car05_policy], pid[15776]
+[xmlrpc][INFO] 2026-12-18 19:57:22,468: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-18 19:57:22,469: Started XML-RPC server [http://127.0.0.1:42669/]
+[rospy.init][INFO] 2026-12-18 19:57:22,470: ROS Slave URI: [http://127.0.0.1:42669/]
+[rospy.impl.masterslave][INFO] 2026-12-18 19:57:22,470: _ready: http://127.0.0.1:42669/
+[rospy.registration][INFO] 2026-12-18 19:57:22,474: Registering with master node http://127.0.0.1:54049
+[xmlrpc][INFO] 2026-12-18 19:57:22,474: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-18 19:57:22,571: registered with master
+[rospy.rosout][INFO] 2026-12-18 19:57:22,572: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-12-18 19:57:22,580: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-12-18 19:57:22,582: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-18 19:57:22,636: topic[/ams_loopback_test/mocap] adding connection to [http://127.0.0.1:42717/], count 0
+[rospy.internal][INFO] 2026-12-18 19:57:22,718: topic[/ams_loopback_test/candidate] adding connection to [/ams_car05_guard], count 0
+[rospy.internal][INFO] 2026-12-18 19:57:22,812: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.core][INFO] 2026-12-18 19:57:25,048: signal_shutdown [AMS controller exit]
+[rospy.internal][INFO] 2026-12-18 19:57:25,056: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-12-18 19:57:25,056: topic[/ams_loopback_test/candidate] removing connection to /ams_car05_guard
+[rospy.internal][INFO] 2026-12-18 19:57:25,057: topic[/ams_loopback_test/mocap] removing connection to http://127.0.0.1:42717/
+[rospy.impl.masterslave][INFO] 2026-12-18 19:57:25,058: AMS controller exit
+[rospy.internal][WARNING] 2026-12-18 19:57:25,061: Unknown error initiating TCP/IP socket to 127.0.0.1:45023 (http://127.0.0.1:42717/): Traceback (most recent call last):
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 562, in connect
+    self.read_header()
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rospy/impl/tcpros_base.py", line 657, in read_header
+    self._validate_header(read_ros_handshake_header(sock, self.read_buff, self.protocol.buff_size))
+AttributeError: 'NoneType' object has no attribute 'buff_size'
+
+[rospy.core][INFO] 2026-12-18 19:57:25,655: signal_shutdown [atexit]

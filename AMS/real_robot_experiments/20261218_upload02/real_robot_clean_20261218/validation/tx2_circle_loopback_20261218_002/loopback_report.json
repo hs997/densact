@@ -1,0 +1,17 @@
+{
+  "passed": false,
+  "isolated_master": "http://127.0.0.1:54049",
+  "physical_hardware_connected": false,
+  "ros_version": 1,
+  "command_mode": "speed_yaw_rate",
+  "wheelbase_m": 0.32,
+  "path_type": "circle",
+  "explicit_arming": true,
+  "hung_policy_stops_and_latches": true,
+  "lost_mocap_stops": true,
+  "explicit_stop_stops_and_latches": true,
+  "output_samples": 115,
+  "max_mock_speed_mps": 0.028992723400006068,
+  "r1_feedforward_rad": 0.3097029445424562,
+  "circle_guard_fields_verified": true
+}
